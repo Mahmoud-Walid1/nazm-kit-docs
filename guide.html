@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>دليل استخدام حزمة نَظْم | Nazm Kit User Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/guide.css" />
+  </head>
+  <body>
+    <div class="guide-toolbar">
+      <div class="container guide-toolbar-inner">
+        <a href="./index.html" class="brand-mark">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" />
+            </svg>
+          </span>
+          <span data-ar-only>العودة لمركز الدعم</span>
+          <span data-en-only>Back to Support Center</span>
+        </a>
+
+        <div class="header-actions">
+          <button type="button" class="lang-toggle" id="langToggle">
+            <span data-ar-only>English</span>
+            <span data-en-only>العربية</span>
+          </button>
+          <button type="button" class="btn btn-primary" id="printGuideBtn">
+            <span data-ar-only>حفظ / طباعة PDF</span>
+            <span data-en-only>Print / Save PDF</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <main class="container">
+      <article class="guide-doc">
+        <header class="guide-cover">
+          <div class="hero-pill">Nazm Kit v1.0 · User Manual</div>
+          <h1>
+            <span data-ar-only>دليل استخدام وتركيب حزمة نَظْم لمتاجر سلة</span>
+            <span data-en-only>Nazm Kit — Official Merchant User Guide</span>
+          </h1>
+          <p>
+            <span data-ar-only>مرجع شامل لتركيب وتخصيص عناصر الحزمة الخمسة على منصة سلة Twilight وتحسين تجربة الجوال.</span>
+            <span data-en-only>Complete setup, customization, and best-practice manual for all five Nazm Kit Salla storefront sections.</span>
+          </p>
+        </header>
+
+        <section class="guide-section">
+          <h2><span data-ar-only>1. التثبيت وإضافة العناصر</span><span data-en-only>1. Installation &amp; Activation</span></h2>
+          <ol class="guide-list">
+            <li><span data-ar-only>من لوحة تحكم متجرك في سلة، انتقل إلى: تصميم المتجر &rarr; متجر الثيمات &rarr; حزم المكونات، ثم ثبّت حزمة «نَظْم».</span><span data-en-only>In Salla Dashboard, open Store Design &rarr; Themes Marketplace &rarr; Component Bundles and install Nazm Kit.</span></li>
+            <li><span data-ar-only>افتح تصميم المتجر &rarr; تخصيص &rarr; الصفحة الرئيسية &rarr; إضافة عنصر.</span><span data-en-only>Navigate to Store Design &rarr; Customize &rarr; Home Page &rarr; Add Component.</span></li>
+            <li><span data-ar-only>اختر العناصر التي تناسب متجرك وعدّل عنوان القسم ونمط العرض من القائمة الجانبية فورًا.</span><span data-en-only>Add the desired Nazm Kit sections and configure titles, layout styles, and colors visually.</span></li>
+          </ol>
+          <div class="note-box">
+            <span data-ar-only>جميع الألوان (لون الهوية الأساسي، الخلفيات، النصوص) تُورّث تلقائيًا من إعدادات ثيم متجرك الحالي، ويمكنك تجاوز لون أي قسم منفردًا متى رغبت.</span>
+            <span data-en-only>Brand colors, typography, and RTL/LTR direction are automatically inherited from your active Salla theme, with optional per-section color overrides.</span>
+          </div>
+        </section>
+
+        <section class="guide-section">
+          <h2><span data-ar-only>2. العرض الموسمي الطائر (seasonal-carousel)</span><span data-en-only>2. Seasonal 3D Carousel</span></h2>
+          <p><span data-ar-only>مصمم لإبراز أبرز عروض الموسم أو المنتجات المختارة بمنظور ثلاثي الأبعاد يركّز على البطاقة الوسطى.</span><span data-en-only>Designed to showcase flagship or seasonal products in a 3D coverflow stage highlighting the active card.</span></p>
+          <ul class="guide-list">
+            <li><span data-ar-only><strong>أنماط المنصة:</strong> طائر متدرج (Floating)، منصة مضاءة (Spotlight)، وصف هادئ متناسق (Minimal).</span><span data-en-only><strong>Stage Styles:</strong> Floating 3D, Spotlight, and Minimal.</span></li>
+            <li><span data-ar-only><strong>أنماط البطاقة:</strong> صورة كاملة بوستر (Poster)، بطاقة بارزة، محددة، أو خلفية هادئة (Soft).</span><span data-en-only><strong>Card Styles:</strong> Full-bleed Poster, Elevated, Bordered, and Soft.</span></li>
+            <li><span data-ar-only><strong>خلفية القسم:</strong> يدعم رفع صورة خلفية مخصصة مع 3 مستويات تعتيم (خفيف / متوسط / قوي) لضمان وضوح النص.</span><span data-en-only><strong>Backdrop:</strong> Supports custom background images with 3 overlay contrast strengths (Light / Medium / Strong).</span></li>
+          </ul>
+          <div class="guide-shot"><img src="./assets/01-seasonal-carousel.jpg" alt="Seasonal Carousel" /></div>
+        </section>
+
+        <section class="guide-section">
+          <h2><span data-ar-only>3. تسوّق حسب التصنيف (shop-by-category)</span><span data-en-only>3. Shop by Category</span></h2>
+          <ul class="guide-list">
+            <li><span data-ar-only>يدعم حتى 24 تصنيفًا في القسم الواحد مع 5 أنماط: شرائح مدمجة (Pills)، بطاقات بارزة، صورة كاملة متراكبة، دوائر، وصفوف مبسطة.</span><span data-en-only>Supports up to 24 categories across 5 visual presets: Pills, Elevated Cards, Overlay, Circles, and Minimal.</span></li>
+            <li><span data-ar-only><strong>الوضع الذكي (Auto):</strong> يعرض شبكة متناسقة على الكمبيوتر وسلايدر أفقي تلقائي على شاشات الجوال.</span><span data-en-only><strong>Auto Mode:</strong> Renders a clean desktop grid and switches automatically to a sliding horizontal rail on mobile.</span></li>
+          </ul>
+          <div class="guide-shot"><img src="./assets/02-shop-by-category.jpg" alt="Shop by Category" /></div>
+        </section>
+
+        <section class="guide-section">
+          <h2><span data-ar-only>4. بانر العروض المتعدد (offer-banner)</span><span data-en-only>4. Multi-Offer Banner</span></h2>
+          <ul class="guide-list">
+            <li><span data-ar-only>أضف عرضًا واحدًا أو حتى 8 عروض متبدلة تلقائيًا داخل نفس القسم.</span><span data-en-only>Supports a single hero offer or up to 8 auto-rotating offer slides in one component.</span></li>
+            <li><span data-ar-only>يدعم الصور الثابتة والصور المتحركة (GIF) مع إمكانية اختيار موضع الصورة (يمين أو يسار) وضبط سرعة التبديل من 1 إلى 12 ثانية.</span><span data-en-only>Supports static images and animated GIFs with configurable media alignment and 1-12s autoplay interval.</span></li>
+          </ul>
+          <div class="guide-shot"><img src="./assets/03-offer-banner.jpg" alt="Offer Banner" /></div>
+        </section>
+
+        <section class="guide-section">
+          <h2><span data-ar-only>5. سلايدر المنتجات الذكي (product-slider)</span><span data-en-only>5. Smart Product Slider</span></h2>
+          <ul class="guide-list">
+            <li><span data-ar-only><strong>مصدر المنتجات:</strong> جلب تلقائي من سلة (أحدث المنتجات، الأكثر مبيعًا، المختارة، أو تصنيف محدد) أو إضافة يدوية.</span><span data-en-only><strong>Data Source:</strong> Dynamic Salla API fetch (latest, best-sellers, category) or manual product selection.</span></li>
+            <li><span data-ar-only>يظهر التقييم بنجمة بارزة، نسبة الخصم تلقائيًا، رمز الريال السعودي الرسمي، وخيار زر «أضف للسلة» السريع.</span><span data-en-only>Displays star ratings, discount percentage badges, the official Saudi Riyal icon, and optional quick add-to-cart buttons.</span></li>
+          </ul>
+          <div class="guide-shot"><img src="./assets/04-product-slider.jpg" alt="Product Slider" /></div>
+        </section>
+
+        <section class="guide-section">
+          <h2><span data-ar-only>6. آراء العملاء (testimonials-slider)</span><span data-en-only>6. Testimonials Slider</span></h2>
+          <ul class="guide-list">
+            <li><span data-ar-only>خمسة قوالب: تركيز على النجوم (Stars Focus)، أفاتار عائم، تحريري، إطار داكن (Spotlight)، وهادئ مبسّط.</span><span data-en-only>Five styles: Stars Focus, Floating Avatar, Editorial, Dark Spotlight, and Minimal.</span></li>
+            <li><span data-ar-only>يكبّر النجوم تلقائيًا في التقييمات التي تحتوي على نجوم بدون نص لضمان جاذبية ومصداقية القسم.</span><span data-en-only>Automatically emphasizes large 5-star bars on star-only reviews so every card looks balanced.</span></li>
+          </ul>
+          <div class="guide-shot"><img src="./assets/05-testimonials-slider.jpg" alt="Testimonials Slider" /></div>
+        </section>
+
+        <section class="guide-section">
+          <h2><span data-ar-only>7. مقاسات الصور الموصى بها والدعم الفني</span><span data-en-only>7. Recommended Image Sizes &amp; Support</span></h2>
+          <table class="specs-table">
+            <thead>
+              <tr>
+                <th><span data-ar-only>المكون</span><span data-en-only>Component</span></th>
+                <th><span data-ar-only>النسبة المقترحة للصورة</span><span data-en-only>Recommended Aspect Ratio</span></th>
+                <th><span data-ar-only>الأبعاد المثالية</span><span data-en-only>Ideal Dimensions</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Seasonal Carousel &amp; Product Slider (Poster)</td>
+                <td>3 : 4 (Portrait)</td>
+                <td>900 &times; 1200 px</td>
+              </tr>
+              <tr>
+                <td>Offer Banner (Overlay / Backdrop)</td>
+                <td>16 : 6 (Wide)</td>
+                <td>1600 &times; 600 px</td>
+              </tr>
+              <tr>
+                <td>Shop by Category (Overlay)</td>
+                <td>4 : 5 or 1 : 1</td>
+                <td>800 &times; 1000 px / 800 &times; 800 px</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>
+            <span data-ar-only>لأي استفسار أو طلب مساعدة في التخصيص: <strong>mahmoud968542@gmail.com</strong></span>
+            <span data-en-only>For technical support or customization inquiries: <strong>mahmoud968542@gmail.com</strong></span>
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Nazm Kit · Support &amp; Documentation</span>
+        <a href="./index.html"><span data-ar-only>العودة للرئيسية</span><span data-en-only>Back to Home</span></a>
+      </div>
+    </footer>
+
+    <script src="./scripts/i18n.js" defer></script>
+  </body>
+</html>

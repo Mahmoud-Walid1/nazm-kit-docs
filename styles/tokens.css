@@ -1,0 +1,54 @@
+:root {
+  /* Semantic Color Tokens */
+  --bg-canvas: #f4f7f9;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f8fafc;
+  --bg-brand-soft: #e6f4f1;
+  --bg-dark-panel: #071923;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-on-brand: #ffffff;
+
+  --brand-50: #effcf9;
+  --brand-100: #d5f5ed;
+  --brand-600: #0f766e;
+  --brand-700: #0d625b;
+  --brand-800: #094540;
+
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+
+  /* 4px Modular Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Concentric Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* Compound Elevation Shadows */
+  --shadow-card: 0 12px 32px rgba(15, 23, 42, 0.06), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-hover: 0 20px 44px rgba(15, 118, 110, 0.10), 0 4px 12px rgba(15, 23, 42, 0.06);
+
+  /* Z-Index Layers */
+  --z-base: 0;
+  --z-surface: 10;
+  --z-dropdown: 20;
+
+  /* Typography */
+  --font-sans: 'Cairo', 'Tajawal', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
